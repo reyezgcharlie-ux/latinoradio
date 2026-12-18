@@ -1,5 +1,40 @@
 [
   {
+    "title": "Sergio Pángaro: La elegancia es una manera de hablarle al otro",
+    "tag": "MÚSICA",
+    "date": "Thu, 17 Dec 2026",
+    "img": "https://indiehoy.com/wp-content/uploads/2026/12/sergio-pangaro-portada.jpg",
+    "url": "https://indiehoy.com/entrevistas/sergio-pangaro-la-elegancia-es-una-manera-de-hablarle-al-otro/"
+  },
+  {
+    "title": "La agenda de recitales para este fin de semana en Buenos Aires",
+    "tag": "MÚSICA",
+    "date": "Thu, 17 Dec 2026",
+    "img": "https://indiehoy.com/wp-content/uploads/2024/11/recitales-4.jpg",
+    "url": "https://indiehoy.com/recitales/agenda-recitales-este-fin-de-semana-buenos-aires/"
+  },
+  {
+    "title": "El álbum punk que marcó a Maynard James Keenan: Lo representa a la perfección",
+    "tag": "MÚSICA",
+    "date": "Thu, 17 Dec 2026",
+    "img": "https://indiehoy.com/wp-content/uploads/2026/05/Maynard-James-Keenan.webp",
+    "url": "https://indiehoy.com/historias/disco-que-mejor-representa-el-punk-segun-maynard-james-keenan/"
+  },
+  {
+    "title": "La canción de 1986 que deslumbró a Peter Gabriel: Es impresionante",
+    "tag": "MÚSICA",
+    "date": "Thu, 17 Dec 2026",
+    "img": "https://indiehoy.com/wp-content/uploads/2023/01/peter-gabriel.jpg",
+    "url": "https://indiehoy.com/historias/la-cancion-que-deslumbro-a-peter-gabriel-es-impresionante/"
+  },
+  {
+    "title": "Juan Gatti: El diseñador que transformó la estética del rock argentino",
+    "tag": "MÚSICA",
+    "date": "Thu, 17 Dec 2026",
+    "img": "https://indiehoy.com/wp-content/uploads/2026/12/Juan-Gatti.webp",
+    "url": "https://indiehoy.com/arte/el-disenador-que-transformo-la-estetica-del-rock-argentino-presentara-un-libro-en-el-malba/"
+  },
+  {
     "title": "Las 10 mejores series del año 2026 según especialistas",
     "tag": "MÚSICA",
     "date": "Thu, 17 Dec 2026",
@@ -35,108 +70,73 @@
     "url": "https://indiehoy.com/arte/banksy-confirmo-la-autoria-de-un-nuevo-mural-en-gales/"
   },
   {
-    "title": "Qué ver en Netflix: 3 películas nuevas aclamadas por la crítica",
-    "tag": "MÚSICA",
+    "title": "Crítica: The Angry Birds Movie 3",
+    "tag": "TENDENCIAS",
     "date": "Thu, 17 Dec 2026",
-    "img": "https://indiehoy.com/wp-content/uploads/2026/12/possible-love-netflix.webp",
-    "url": "https://indiehoy.com/cine/que-ver-en-netflix-3-peliculas-nuevas-aclamadas-por-la-critica/"
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/critica-the-angry-birds-movie-3/"
   },
   {
-    "title": "Spotify y Marvel lanzaron una playlist personalizada que combina tus gustos musicales con el universo de Avengers",
-    "tag": "MÚSICA",
+    "title": "Ludwig Göransson, Willie D. Burton y Gary A. Rizzo: El universo sonoro de La Odisea",
+    "tag": "TENDENCIAS",
     "date": "Thu, 17 Dec 2026",
-    "img": "https://indiehoy.com/wp-content/uploads/2026/12/avengers-doomsday-1.webp",
-    "url": "https://indiehoy.com/noticias/spotify-y-marvel-lanzaron-una-playlist-personalizada-que-combina-tus-gustos-musicales-con-el-universo-de-avengers/"
+    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/2-Ludwig-Goransson-Willie-D.-Burton-y-Gary-A.-Rizzo-El-universo-sonoro-de-La-Odisea-1-1.jpg",
+    "url": "https://es.rollingstone.com/ludwig-goransson-willie-d-burton-y-gary-a-rizzo-el-universo-sonoro-de-la-odisea/"
   },
   {
-    "title": "Funko lanzó una figura de Ozzy Osbourne inspirada en su último concierto",
-    "tag": "MÚSICA",
+    "title": "Los 10 mejores discos de indie rock de 2026, según Rolling Stone",
+    "tag": "TENDENCIAS",
     "date": "Thu, 17 Dec 2026",
-    "img": "https://indiehoy.com/wp-content/uploads/2026/12/ozzy-osbourne-funko.webp",
-    "url": "https://indiehoy.com/tendencias/funko-lanzo-una-figura-de-ozzy-osbourne-inspirada-en-su-ultimo-concierto/"
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/arg-los-10-mejores-discos-de-indie-rock-de-2026-segun-rolling-stone/"
   },
   {
-    "title": "Qué ver en Disney+: 3 series aclamadas por la crítica",
-    "tag": "MÚSICA",
+    "title": "Cristian Mungiu: Los peligros de imponer nuestras convicciones en Fjord",
+    "tag": "TENDENCIAS",
     "date": "Thu, 17 Dec 2026",
-    "img": "https://indiehoy.com/wp-content/uploads/2025/02/paradise-disney.jpg",
-    "url": "https://indiehoy.com/series/que-ver-en-disney-3-series-aclamadas-por-la-critica/"
+    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/2-Cristian-Mungiu-Los-peligros-de-imponer-nuestras-convicciones-en-Fjord-.jpg",
+    "url": "https://es.rollingstone.com/cristian-mungiu-los-peligros-de-imponer-nuestras-convicciones-en-fjord/"
   },
   {
-    "title": "Los 10 mejores discos de post-punk de los 70 según la crítica",
-    "tag": "MÚSICA",
+    "title": "Antonia, donde Bogotá se degusta en cada plato",
+    "tag": "TENDENCIAS",
     "date": "Thu, 17 Dec 2026",
-    "img": "https://indiehoy.com/wp-content/uploads/2026/12/10-discos-post-punk-anos-70.webp",
-    "url": "https://indiehoy.com/historias/los-10-mejores-discos-de-post-punk-de-los-70-segun-la-critica/"
+    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/2-Antonia-donde-Bogota-se-degusta-en-cada-plato-.jpg",
+    "url": "https://es.rollingstone.com/antonia-donde-bogota-se-degusta-en-cada-plato/"
   },
   {
-    "title": "Avengers: Doomsday no es una película; es un combo extragrande de fan service de Marvel",
+    "title": "Sex Pistols cancela conciertos tras la hospitalización del guitarrista Steve Jones",
     "tag": "TENDENCIAS",
-    "date": "Wed, 16 Dec 2026",
-    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/Avengers-Doomsday-¿la-peor-pelicula-de-Marvel-2.jpg",
-    "url": "https://es.rollingstone.com/avengers-doomsday-no-es-una-pelicula-es-un-combo-extragrande-de-fan-service-de-marvel/"
-  },
-  {
-    "title": "Aquí está el primer avance de The Lord of the Rings: The Hunt for Gollum",
-    "tag": "TENDENCIAS",
-    "date": "Wed, 16 Dec 2026",
+    "date": "Thu, 17 Dec 2026",
     "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
-    "url": "https://es.rollingstone.com/aqui-esta-el-primer-avance-de-the-lord-of-the-rings-the-hunt-for-gollum/"
+    "url": "https://es.rollingstone.com/sex-pistols-cancela-conciertos-tras-la-hospitalizacion-del-guitarrista-steve-jones/"
   },
   {
-    "title": "Óscar Jaenada: El pasado criminal, la transformación y los desafíos de la actuación en Kill Jackie",
+    "title": "Sello de Doechii responde a la demanda de Gotye y responsabiliza a Capitol Records",
     "tag": "TENDENCIAS",
-    "date": "Wed, 16 Dec 2026",
-    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/2-Oscar-Jaenada-El-pasado-criminal-la-transformacion-y-los-desafios-de-la-actuacion-en-Kill-Jackie-.jpg",
-    "url": "https://es.rollingstone.com/oscar-jaenada-el-pasado-criminal-la-transformacion-y-los-desafios-de-la-actuacion-en-kill-jackie/"
-  },
-  {
-    "title": "Keityn y Edgar Barrera unen a Grupo Frontera y Grupo Firme en ‘Pregúntale’",
-    "tag": "TENDENCIAS",
-    "date": "Wed, 16 Dec 2026",
+    "date": "Thu, 17 Dec 2026",
     "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
-    "url": "https://es.rollingstone.com/keityn-y-edgar-barrera-unen-a-grupo-frontera-y-grupo-firme-en-preguntale/"
+    "url": "https://es.rollingstone.com/sello-de-doechii-responde-a-la-demanda-de-gotye-y-responsabiliza-a-capitol-records/"
   },
   {
-    "title": "Four Seasons Hotel Los Angeles at Beverly Hills: un refugio de lujo donde la esencia de L.A. se vive sin prisa",
+    "title": "¿Mick Jagger sale de gira? 13 consejos para el cantante de los Rolling Stones",
     "tag": "TENDENCIAS",
-    "date": "Wed, 16 Dec 2026",
-    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/Four-Seasons-Hotel-Los-Angeles-at-Beverly-Hills-un-refugio-de-lujo-donde-la-esencia-de-LA-se-vive-sin-prisa-4.jpg",
-    "url": "https://es.rollingstone.com/four-seasons-hotel-los-angeles-at-beverly-hills-un-refugio-de-lujo-donde-la-esencia-de-l-a-se-vive-sin-prisa/"
-  },
-  {
-    "title": "Crítica: La Gradiva ",
-    "tag": "TENDENCIAS",
-    "date": "Tue, 15 Dec 2026",
+    "date": "Thu, 17 Dec 2026",
     "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
-    "url": "https://es.rollingstone.com/critica-la-gradiva/"
+    "url": "https://es.rollingstone.com/arg-mick-jagger-sale-de-gira-13-consejos-para-el-cantante-de-los-rolling-stones/"
   },
   {
-    "title": "Crítica: Artificial",
+    "title": "Trump veta proyecto de ley que busca publicar más archivos de Epstein",
     "tag": "TENDENCIAS",
-    "date": "Tue, 15 Dec 2026",
+    "date": "Thu, 17 Dec 2026",
     "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
-    "url": "https://es.rollingstone.com/critica-artificial/"
+    "url": "https://es.rollingstone.com/trump-veta-proyecto-de-ley-que-busca-publicar-mas-archivos-de-epstein/"
   },
   {
-    "title": "Zoe Gotusso agregó una segunda fecha en el Teatro Coliseo para cerrar el año",
+    "title": "AQDC: Loyaltty, la nueva era de la Mami Trap chilena",
     "tag": "TENDENCIAS",
-    "date": "Tue, 15 Dec 2026",
-    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
-    "url": "https://es.rollingstone.com/arg-zoe-gotusso-agrego-una-segunda-fecha-en-el-teatro-coliseo-para-cerrar-el-ano/"
-  },
-  {
-    "title": "Markus Schleinzer, Rose y el derecho a definir nuestra identidad",
-    "tag": "TENDENCIAS",
-    "date": "Tue, 15 Dec 2026",
-    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/2-Markus-Schleinzer-Rose-y-el-derecho-a-definir-nuestra-identidad-.jpg",
-    "url": "https://es.rollingstone.com/markus-schleinzer-rose-y-el-derecho-a-definir-nuestra-identidad/"
-  },
-  {
-    "title": "Lee Majors (1939-2026): El hombre de los 6 millones de dólares",
-    "tag": "TENDENCIAS",
-    "date": "Tue, 15 Dec 2026",
-    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/2-Lee-Majors-1939-2026-El-hombre-de-los-6-millones-de-dolares.jpg",
-    "url": "https://es.rollingstone.com/lee-majors-1939-2026-el-hombre-de-los-6-millones-de-dolares/"
+    "date": "Thu, 17 Dec 2026",
+    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/2-AQDC-Loyaltty-la-nueva-era-de-la-Mami-Trap-chilena-.jpg",
+    "url": "https://es.rollingstone.com/aqdc-loyaltty-la-nueva-era-de-la-mami-trap-chilena/"
   }
 ]
