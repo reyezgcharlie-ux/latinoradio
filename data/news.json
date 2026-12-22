@@ -1,5 +1,12 @@
 [
   {
+    "title": "Paul Simon elige sus dos mejores canciones",
+    "tag": "MÚSICA",
+    "date": "Mon, 21 Dec 2026",
+    "img": "https://indiehoy.com/wp-content/uploads/2026/10/paul-simon.webp",
+    "url": "https://indiehoy.com/historias/paul-simon-elige-dos-mejores-canciones/"
+  },
+  {
     "title": "6 discos de rock que tienen un gato en la portada",
     "tag": "MÚSICA",
     "date": "Mon, 21 Dec 2026",
@@ -63,11 +70,11 @@
     "url": "https://indiehoy.com/series/que-ver-en-hbo-max-4-series-que-son-furor-y-estan-entre-las-mas-vistas-del-momento/"
   },
   {
-    "title": "Qué ver en Netflix: 4 películas que están entre las más elegidas del momento",
-    "tag": "MÚSICA",
+    "title": "El mundo en disputa: guerras, derechas y resistencias políticas en 2026",
+    "tag": "TENDENCIAS",
     "date": "Mon, 21 Dec 2026",
-    "img": "https://indiehoy.com/wp-content/uploads/2026/12/Felicidades_n_00_35_30_01_R.webp",
-    "url": "https://indiehoy.com/cine/netflix-4-peliculas-que-estan-entre-las-mas-elegidas-del-momento/"
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/el-mundo-en-disputa-guerras-derechas-y-resistencias-politicas-en-2026/"
   },
   {
     "title": "Obituario 2026",
@@ -131,12 +138,5 @@
     "date": "Mon, 21 Dec 2026",
     "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
     "url": "https://es.rollingstone.com/arg-pablo-dacal-al-costado-del-camino/"
-  },
-  {
-    "title": "Los 10 mejores discos de heavy metal de 2026, según Rolling Stone",
-    "tag": "TENDENCIAS",
-    "date": "Mon, 21 Dec 2026",
-    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
-    "url": "https://es.rollingstone.com/arg-los-10-mejores-discos-de-heavy-metal-de-2026-segun-rolling-stone/"
   }
 ]
