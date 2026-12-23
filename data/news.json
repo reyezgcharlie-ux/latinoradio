@@ -1,5 +1,26 @@
 [
   {
+    "title": "Murió Clint Eastwood, leyenda del cine estadounidense, a sus 96 años",
+    "tag": "MÚSICA",
+    "date": "Wed, 23 Dec 2026",
+    "img": "https://indiehoy.com/wp-content/uploads/2023/05/clint-eastwood.jpg",
+    "url": "https://indiehoy.com/cine/murio-clint-eastwood-leyenda-del-cine-estadounidense/"
+  },
+  {
+    "title": "Más allá de la sociedad: De qué trata la nueva docuserie de Netflix sobre la tragedia de los Andes",
+    "tag": "MÚSICA",
+    "date": "Tue, 22 Dec 2026",
+    "img": "https://indiehoy.com/wp-content/uploads/2026/12/MAS-ALLA-DE-LA-SOCIEDAD-NETFLIX-.webp",
+    "url": "https://indiehoy.com/series/mas-alla-de-la-sociedad-de-que-trata-la-nueva-docuserie-de-netflix-sobre-la-tragedia-de-los-andes/"
+  },
+  {
+    "title": "Los 10 discos que hay que escuchar antes de morir según especialistas",
+    "tag": "MÚSICA",
+    "date": "Tue, 22 Dec 2026",
+    "img": "https://indiehoy.com/wp-content/uploads/2025/08/10-discos-hay-que-escuchar-antes-de-morir.webp",
+    "url": "https://indiehoy.com/historias/10-discos-que-hay-que-escuchar-antes-de-morir/"
+  },
+  {
     "title": "5 películas que entran en el dominio público en 2027",
     "tag": "MÚSICA",
     "date": "Tue, 22 Dec 2026",
@@ -49,25 +70,67 @@
     "url": "https://indiehoy.com/historias/a-39-anos-de-su-muerte-3-curiosidades-sobre-luca-prodan-que-pocos-conocen/"
   },
   {
-    "title": "¿Grabamos los shows para recordarlos o para demostrar en redes que estuvimos ahí?",
-    "tag": "MÚSICA",
+    "title": "Crítica: Animales (Animals)",
+    "tag": "TENDENCIAS",
     "date": "Tue, 22 Dec 2026",
-    "img": "https://indiehoy.com/wp-content/uploads/2026/12/gente-en-un-show-filmando.webp",
-    "url": "https://indiehoy.com/noticias/grabamos-los-shows-para-recordarlos-o-para-demostrar-en-redes-que-estuvimos-ahi/"
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/critica-animales-animals/"
   },
   {
-    "title": "Antes de ser una estrella del pop art, Andy Warhol diseñó estas postales navideñas",
-    "tag": "MÚSICA",
+    "title": "Crítica: El ser querido",
+    "tag": "TENDENCIAS",
     "date": "Tue, 22 Dec 2026",
-    "img": "https://indiehoy.com/wp-content/uploads/2026/12/andy-warhol-postales-navidenas.webp",
-    "url": "https://indiehoy.com/arte/antes-de-ser-una-estrella-del-pop-art-andy-warhol-diseno-estas-postales-navidenas/"
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/critica-el-ser-querido/"
   },
   {
-    "title": "No todo es felicidad: 3 películas que muestran el lado más oscuro de la Navidad",
-    "tag": "MÚSICA",
+    "title": "Ben Watkins y Jaalen Best cuentan cómo Cassius Clay se convirtió en Muhammad Ali",
+    "tag": "TENDENCIAS",
     "date": "Tue, 22 Dec 2026",
-    "img": "https://indiehoy.com/wp-content/uploads/2026/12/black-christmas.webp",
-    "url": "https://indiehoy.com/cine/3-peliculas-que-muestran-el-lado-mas-oscuro-de-la-navidad/"
+    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/2-Ben-Watkins-y-Jaalen-Best-cuentan-como-Cassius-Clay-se-convirtio-en-Muhammad-Ali-.jpg",
+    "url": "https://es.rollingstone.com/ben-watkins-y-jaalen-best-cuentan-como-cassius-clay-se-convirtio-en-muhammad-ali/"
+  },
+  {
+    "title": "China cancela el evento de estreno de Duna: parte 3",
+    "tag": "TENDENCIAS",
+    "date": "Tue, 22 Dec 2026",
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/china-cancela-el-evento-de-estreno-de-duna-parte-3/"
+  },
+  {
+    "title": "Aquí está el primer tráiler de la adaptación cinematográfica de La leyenda de Zelda",
+    "tag": "TENDENCIAS",
+    "date": "Tue, 22 Dec 2026",
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/aqui-esta-el-primer-trailer-de-la-adaptacion-cinematografica-de-la-leyenda-de-zelda/"
+  },
+  {
+    "title": "Pepperstone anuncia su expansión en Colombia",
+    "tag": "TENDENCIAS",
+    "date": "Tue, 22 Dec 2026",
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/pepperstone-anuncia-su-expansion-en-colombia/"
+  },
+  {
+    "title": "El Tribunal Supremo confirma la condena de Luis Rubiales por caso Jenni Hermoso",
+    "tag": "TENDENCIAS",
+    "date": "Tue, 22 Dec 2026",
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/el-tribunal-supremo-confirma-la-condena-de-luis-rubiales-por-caso-jenni-hermoso/"
+  },
+  {
+    "title": "Lance Henriksen (1940-2026): El actor que encontró su lugar entre demonios, androides, monstruos y alienígenas",
+    "tag": "TENDENCIAS",
+    "date": "Tue, 22 Dec 2026",
+    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/2-Lance-Henriksen-1940-2026-El-actor-que-encontro-su-lugar-entre-demonios-androides-monstruos-y-alienigenas-.jpg",
+    "url": "https://es.rollingstone.com/lance-henriksen-1940-2026-el-actor-que-encontro-su-lugar-entre-demonios-androides-monstruos-y-alienigenas/"
+  },
+  {
+    "title": "Yandel anuncia Inmortal, su próximo álbum de reggaetón sinfónico",
+    "tag": "TENDENCIAS",
+    "date": "Tue, 22 Dec 2026",
+    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/Yandel-anuncia-Inmortal-su-proximo-album-de-reggaeton-sinfonico-1.jpg",
+    "url": "https://es.rollingstone.com/yandel-anuncia-inmortal-su-proximo-album-de-reggaeton-sinfonico/"
   },
   {
     "title": "¿Qué implica la aprobación de la reforma tributaria?",
@@ -75,68 +138,5 @@
     "date": "Tue, 22 Dec 2026",
     "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
     "url": "https://es.rollingstone.com/que-implica-la-aprobacion-de-la-reforma-tributaria/"
-  },
-  {
-    "title": "Rocambole inaugura una muestra inspirada en ‘Oktubre’ en Mar del Plata",
-    "tag": "TENDENCIAS",
-    "date": "Tue, 22 Dec 2026",
-    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
-    "url": "https://es.rollingstone.com/arg-rocambole-inaugura-una-muestra-inspirada-en-oktubre-en-mar-del-plata/"
-  },
-  {
-    "title": "ZYN presenta: 2026, A Year In Music",
-    "tag": "TENDENCIAS",
-    "date": "Tue, 22 Dec 2026",
-    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
-    "url": "https://es.rollingstone.com/zyn-presenta-2026-a-year-in-music/"
-  },
-  {
-    "title": "Los Brujos: “En los 90 no le teníamos miedo a ningún escenario”",
-    "tag": "TENDENCIAS",
-    "date": "Tue, 22 Dec 2026",
-    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/Gemini_Generated_Image_382278d8ae2eff06-683x1024.jpeg",
-    "url": "https://es.rollingstone.com/arg-los-brujos-en-los-90-no-le-teniamos-miedo-a-ningun-escenario/"
-  },
-  {
-    "title": "El mundo en disputa: guerras, derechas y resistencias políticas en 2026",
-    "tag": "TENDENCIAS",
-    "date": "Mon, 21 Dec 2026",
-    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
-    "url": "https://es.rollingstone.com/el-mundo-en-disputa-guerras-derechas-y-resistencias-politicas-en-2026/"
-  },
-  {
-    "title": "Obituario 2026",
-    "tag": "TENDENCIAS",
-    "date": "Mon, 21 Dec 2026",
-    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
-    "url": "https://es.rollingstone.com/obituario-2026/"
-  },
-  {
-    "title": "Crítica: VisionQuest",
-    "tag": "TENDENCIAS",
-    "date": "Mon, 21 Dec 2026",
-    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
-    "url": "https://es.rollingstone.com/critica-visionquest/"
-  },
-  {
-    "title": "Crítica: Puedes verlo todo (You Can See Everything)",
-    "tag": "TENDENCIAS",
-    "date": "Mon, 21 Dec 2026",
-    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
-    "url": "https://es.rollingstone.com/critica-puedes-verlo-todo-you-can-see-everything/"
-  },
-  {
-    "title": "Crítica: Josephine: Fragmentos de un crimen",
-    "tag": "TENDENCIAS",
-    "date": "Mon, 21 Dec 2026",
-    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
-    "url": "https://es.rollingstone.com/critica-josephine-fragmentos-de-un-crimen/"
-  },
-  {
-    "title": "Los hermanos Russo responden a la mala recepción de Avengers: Doomsday",
-    "tag": "TENDENCIAS",
-    "date": "Mon, 21 Dec 2026",
-    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
-    "url": "https://es.rollingstone.com/los-hermanos-russo-responden-a-la-mala-recepcion-de-avengers-doomsday/"
   }
 ]
