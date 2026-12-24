@@ -1,5 +1,19 @@
 [
   {
+    "title": "El significado de A Day In The Life, la obra maestra de The Beatles",
+    "tag": "MÚSICA",
+    "date": "Wed, 23 Dec 2026",
+    "img": "https://indiehoy.com/wp-content/uploads/2020/10/thebeatles-1.jpg",
+    "url": "https://indiehoy.com/historias/significado-a-day-in-the-life-obra-maestra-the-beatles/"
+  },
+  {
+    "title": "Joey Ramone explicó qué significaba realmente ser punk",
+    "tag": "MÚSICA",
+    "date": "Wed, 23 Dec 2026",
+    "img": "https://indiehoy.com/wp-content/uploads/2025/08/joey-ramone.webp",
+    "url": "https://indiehoy.com/historias/joey-ramone-explico-que-significaba-realmente-ser-punk/"
+  },
+  {
     "title": "Eddie Vedder más allá de Pearl Jam: 5 canciones para descubrir su faceta solista",
     "tag": "MÚSICA",
     "date": "Wed, 23 Dec 2026",
@@ -56,17 +70,73 @@
     "url": "https://indiehoy.com/cine/3-peliculas-de-accion-para-ver-en-navidad/"
   },
   {
-    "title": "10 sagas que estrenarán nuevas películas en 2027",
-    "tag": "MÚSICA",
+    "title": "España tampoco hará parte de Eurovisión en 2027 por la participación de Israel",
+    "tag": "TENDENCIAS",
     "date": "Wed, 23 Dec 2026",
-    "img": "https://indiehoy.com/wp-content/uploads/2026/12/EL-SENOR-DE-LOS-ANILLOS-LA-MOMIA.webp",
-    "url": "https://indiehoy.com/cine/10-sagas-que-estrenaran-nuevas-peliculas-en-2027/"
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/espana-tampoco-hara-parte-de-eurovision-en-2027-por-la-participacion-de-israel/"
   },
   {
-    "title": "Festival Bai Bai en Chapadmalal: Fechas, programación y entradas",
-    "tag": "MÚSICA",
+    "title": "Weber: el mejor acompañante para las reuniones de fin de año",
+    "tag": "TENDENCIAS",
     "date": "Wed, 23 Dec 2026",
-    "img": "https://indiehoy.com/wp-content/uploads/2026/12/festival-bai-bai.webp",
-    "url": "https://indiehoy.com/recitales/festival-bai-bai-en-chapadmalal-fechas-programacion-y-entradas/"
+    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/2-Weber-el-mejor-acompanante-para-las-reuniones-de-fin-de-ano-.jpg",
+    "url": "https://es.rollingstone.com/weber-el-mejor-acompanante-para-las-reuniones-de-fin-de-ano/"
+  },
+  {
+    "title": "Retrato de una obsesión: cómo es el ‘Diario de una fan de Charly García’, de Inés Ulanovsky",
+    "tag": "TENDENCIAS",
+    "date": "Wed, 23 Dec 2026",
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/arg-retrato-de-una-obsesion-como-es-el-diario-de-una-fan-de-charly-garcia-de-ines-ulanovsky/"
+  },
+  {
+    "title": "Clint Eastwood: 25 películas esenciales",
+    "tag": "TENDENCIAS",
+    "date": "Wed, 23 Dec 2026",
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/arg-clint-eastwood-25-peliculas-esenciales/"
+  },
+  {
+    "title": "Clint Eastwood (1930-2026): El último hombre del viejo Hollywood",
+    "tag": "TENDENCIAS",
+    "date": "Wed, 23 Dec 2026",
+    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/2-Clint-Eastwood-1930-2026-El-ultimo-hombre-del-viejo-Hollywood-.jpg",
+    "url": "https://es.rollingstone.com/clint-eastwood-1930-2026-el-ultimo-hombre-del-viejo-hollywood/"
+  },
+  {
+    "title": "Justicia argentina condena a seis profesionales de la salud por la muerte de Maradona",
+    "tag": "TENDENCIAS",
+    "date": "Wed, 23 Dec 2026",
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/justicia-argentina-condena-a-seis-profesionales-de-la-salud-por-la-muerte-de-maradona/"
+  },
+  {
+    "title": "Crítica: Las furias (Furies)",
+    "tag": "TENDENCIAS",
+    "date": "Wed, 23 Dec 2026",
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/critica-las-furias-furies/"
+  },
+  {
+    "title": "El rumor de que Frank Ocean estrenaría una película sorpresa en Navidad es falso",
+    "tag": "TENDENCIAS",
+    "date": "Wed, 23 Dec 2026",
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/el-rumor-de-que-frank-ocean-estrenaria-una-pelicula-sorpresa-en-navidad-es-falso/"
+  },
+  {
+    "title": "Clave Especial despide el año con ‘Siete’, una canción que invoca al éxito en 2027",
+    "tag": "TENDENCIAS",
+    "date": "Wed, 23 Dec 2026",
+    "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+    "url": "https://es.rollingstone.com/clave-especial-despide-el-ano-con-siete-una-cancion-que-invoca-al-exito-en-2027/"
+  },
+  {
+    "title": "Rosalind Eleazar: “El éxito nunca te dará un verdadero sentido de tu propio valor”",
+    "tag": "TENDENCIAS",
+    "date": "Wed, 23 Dec 2026",
+    "img": "https://es.rollingstone.com/wp-content/uploads/2026/12/2-Rosalind-Eleazar-El-exito-nunca-te-dara-un-verdadero-sentido-de-tu-propio-valor-.jpg",
+    "url": "https://es.rollingstone.com/rosalind-eleazar-el-exito-nunca-te-dara-un-verdadero-sentido-de-tu-propio-valor/"
   }
 ]
